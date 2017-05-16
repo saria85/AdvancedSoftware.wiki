@@ -1,5 +1,5 @@
 this application has the registration form. the registration form contains :name, last name, address, and image.
-in first registration form the user can fill the address or not, later when he or she gets to log in, it will be updated by the current location.page for adding address and image is separate but update the registration form.
+in first registration form the user can fill the address or not, later when he or she gets to log in,and goes to hope page and touched locate me, it will be updated by the current location.page for adding address and image is separate but update the registration form.
 ![Registration form](https://github.com/saria85/AdvancedSoftware/blob/master/Lab5/registration.png)
 ![take photo](https://github.com/saria85/AdvancedSoftware/blob/master/Lab5/map.png)
 
