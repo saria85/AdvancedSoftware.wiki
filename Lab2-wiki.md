@@ -4,12 +4,10 @@ this shows the current location:
 ![current location](https://github.com/saria85/AdvancedSoftware/blob/master/Lab2/Doc/current.png)
 
 this shows the distance between two locations:
+![distance]( https://github.com/saria85/AdvancedSoftware/blob/master/Lab2/Doc/direction.png)
 
-https://github.com/saria85/AdvancedSoftware/blob/master/Lab2/Doc/direction.png
-
-this shows the result, once the user write down something in the text box:
-
-![angular](https://github.com/saria85/AdvancedSoftware/blob/master/Lab2/Doc/hello.png)
+this shows the result once the user write down something in the textbox:
+[angular](https://github.com/saria85/AdvancedSoftware/blob/master/Lab2/Doc/hello.png)
 
 
 
