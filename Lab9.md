@@ -1,1 +1,1 @@
-Lab 9
+The idea for doing this Lab Assignment is creating a private rest service with combination of two public Rest service
