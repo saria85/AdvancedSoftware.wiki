@@ -2,7 +2,9 @@ The idea for doing this Lab Assignment is creating a private rest service with a
 
 I used open Weather map API, that we can get the weather by zipcode, city name ,...
 so I used this api in the application to get the weather.
-if the name of the country being provided it will go for that country otherwise the default is US
+if the name of the country being provided it will go for that country otherwise the default is US:
+
+![](https://github.com/saria85/AdvancedSoftware/blob/master/Lab9/Doc/Untitled.png)
 
 
 ![](https://github.com/saria85/AdvancedSoftware/blob/master/Lab9/Doc/Untitled.png)
