@@ -6,5 +6,4 @@ if the name of the country being provided it will go for that country otherwise 
 
 ![](https://github.com/saria85/AdvancedSoftware/blob/master/Lab9/Doc/Untitled.png)
 
-
-![](https://github.com/saria85/AdvancedSoftware/blob/master/Lab9/Doc/Untitled.png)
+![](https://github.com/saria85/AdvancedSoftware/blob/master/Lab9/Doc/101.png)
